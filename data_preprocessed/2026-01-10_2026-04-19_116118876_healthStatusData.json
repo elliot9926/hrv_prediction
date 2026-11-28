@@ -2469,6 +2469,7 @@
             },
             {
                 "type": "SPO2",
+                "value": 96.0,
                 "baselineUpperLimit": 100.0,
                 "baselineLowerLimit": 90.0,
                 "status": "UNKNOWN",
